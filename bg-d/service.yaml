@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: myapp-svc
+spec:
+  ports:
+  - port: 80
+    targetPort: 8080
+  selector:
+    app: myapp
+    env: blue     # <-- initially points to blue
+  type: ClusterIP
+
